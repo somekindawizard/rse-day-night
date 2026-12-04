@@ -2,16 +2,23 @@
   "id": "day_night",
   "name": "Day & Night",
   "version": "1.1.0",
+  "github": "somekindawizard/rse-day-night",
   "api": 2,
   "entry": "main.lua",
   "profile": "content",
   "category": "Visual",
-  "games": ["emerald", "ruby", "sapphire"],
+  "games": [
+    "emerald",
+    "ruby",
+    "sapphire"
+  ],
   "game_version": ">=0.4.0 <2.0.0",
   "priority": 10,
   "dependencies": [],
   "optional_dependencies": [],
   "conflicts": [],
-  "permissions": ["engine_internals"],
+  "permissions": [
+    "engine_internals"
+  ],
   "description": "Morning, day, evening and night on the outdoor maps of Emerald, Ruby and Sapphire, following the game's clock. In the evening and at night, house windows, shop and Gym doors, Battle Tents (Contest Halls on Ruby/Sapphire) and Rustboro's street lamps light up. The tint changes in steps over the last hour of each period. TIME OF DAY can lock one period."
 }
